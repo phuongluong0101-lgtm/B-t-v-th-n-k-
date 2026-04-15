@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-pastel-pink: #FFD1DC;
+  --color-pastel-blue: #B2E2F2;
+  --color-pastel-yellow: #FFF9C4;
+  --color-pastel-green: #C1E1C1;
+  --color-pastel-purple: #E0BBE4;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-pastel-yellow/30 text-slate-800 overflow-hidden;
+  }
+}
+
+.canvas-container {
+  @apply shadow-2xl rounded-3xl overflow-hidden border-8 border-white;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
